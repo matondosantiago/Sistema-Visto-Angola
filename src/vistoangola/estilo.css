@@ -1,0 +1,104 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 2 de mai. de 2026, 18:59:09
+    Author     : Matondo Santiago
+*/
+
+/* Fundo elegante - Azul escuro/cinza corporativo */
+
+/* O painel principal do Alerta */
+.dialog-pane {
+    -fx-background-color: #f4f4f4;
+    -fx-border-color: #2c3e50;
+    -fx-border-width: 2;
+}
+
+/* A parte de cima (onde fica o título) */
+.dialog-pane .header-panel {
+    -fx-background-color: #2c3e50;
+}
+
+.dialog-pane .header-panel .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+}
+
+/* A área de texto da mensagem */
+.dialog-pane .content {
+    -fx-text-fill: #2c3e50;
+    -fx-font-size: 13px;
+}
+
+/* Estilizar os botões (OK, Cancelar) */
+.dialog-pane .button {
+    -fx-background-color: #2c3e50;
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+}
+
+.dialog-pane .button:hover {
+    -fx-background-color: #34495e;
+}
+
+.root {
+    -fx-background-color: #f4f4f4;
+    -fx-font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+}
+
+/* Barra de Menus Profissional */
+.menu-bar {
+    -fx-background-color: #2c3e50; /* Azul escuro formal */
+    -fx-padding: 5 10 5 10;
+}
+
+.menu-bar .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* Efeito ao passar o rato nos menus */
+.menu:hover, .menu:showing {
+    -fx-background-color: #34495e;
+}
+
+/* Painel Central (Onde podes colocar o Brasão) */
+.center-pane {
+    -fx-alignment: center;
+    -fx-padding: 50;
+}
+
+.titulo-app {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+}
+
+/* Estilo para a caixa do menu que abre (o popup) */
+.context-menu {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #2c3e50;
+    -fx-border-width: 1;
+}
+
+/* Estilo para cada item dentro do menu */
+.menu-item {
+    -fx-padding: 8 15 8 15;
+}
+
+.menu-item .label {
+    -fx-text-fill: #2c3e50; /* Texto escuro no fundo branco */
+    -fx-font-weight: normal;
+}
+
+/* Quando passas o rato no item (Registar Novo Visto) */
+.menu-item:focused {
+    -fx-background-color: #34495e;
+}
+
+.menu-item:focused .label {
+    -fx-text-fill: white;
+}
